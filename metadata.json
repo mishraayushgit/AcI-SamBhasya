@@ -1,0 +1,6 @@
+{
+  "name": "ACI-SAMBHASYA",
+  "description": "Ambient Clinical Intelligence & Automated SOAP Generation System — Ambient Clinical Intelligence.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
